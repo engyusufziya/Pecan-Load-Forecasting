@@ -16,6 +16,8 @@ wandb/
 runs/
 *.pt
 *.joblib
+!data/outputs/DL-001/best.pt
+!data/outputs/DL-001/preprocess.joblib
 
 # Editör yapılandırmaları ve önbellek
 .vscode/
