@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Büyük ham veri (GitHub sınırı) ve yerel çıktılar
+data/raw/*.csv
+!data/raw/open-meteo-*.csv
+logs/
+wandb/
+runs/
+*.pt
+*.joblib
+
+# Editör yapılandırmaları ve önbellek
+.vscode/
+.idea/
+.cache/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db

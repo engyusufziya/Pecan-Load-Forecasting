@@ -1,0 +1,10 @@
+{
+  "request": {
+    "household_id": 1,
+    "t0": "2018-11-02T14:00:00Z"
+  },
+  "status": 404,
+  "response": {
+    "detail": "Hane 1, t0 2018-11-02T14:00:00+00:00 için val/test penceresi yok (15 dk ızgarası, kesintisiz 24 saat geçmiş ve 1 saat hedef gerekir)."
+  }
+}

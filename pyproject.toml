@@ -1,0 +1,16 @@
+# Paket tanımı: `pip install -e .` ile `pecan_forecasting` import edilebilir olur.
+# Bağımlılıklar burada listelenmez; Colab'daki hazır torch/pandas sürümleri
+# korunsun diye kurulum `--no-deps` ile yapılır (bkz. notebooks/00_colab_setup.ipynb).
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pecan-forecasting"
+version = "0.1.0"
+description = "CNN-TFT residential net load forecasting (Pecan Street, Austin 2018)"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

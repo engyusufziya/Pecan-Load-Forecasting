@@ -1,0 +1,14 @@
+{
+  "run_id": "DL-001",
+  "split": "test",
+  "best_epoch": 5,
+  "n_windows": 184336,
+  "seconds": 336.8,
+  "device": "cpu",
+  "torch": "2.11.0",
+  "evaluated_utc": "2026-11-22T14:28:35+00:00",
+  "pooled_rmse_sorted": 0.7107373556812345,
+  "pooled_rmse_raw_q50": 0.7107396198296076,
+  "pooled_crossing_raw": 6.645473483204582e-05,
+  "train_time_val": null
+}

@@ -1,0 +1,14 @@
+# Google Colab — Colab'da önceden yüklü paketlerle çakışmayı kontrol edin
+numpy
+pandas
+pyarrow
+scikit-learn
+torch
+seaborn
+duckdb>=0.10
+joblib
+holidays>=0.46
+pytorch-lightning>=2.0
+wandb
+optuna
+shap

@@ -1,0 +1,3 @@
+case,dataid,anchor_local,n_candidates,base_kw,pred_kw,actual_kw,sum_contrib_kw,top3
+midday_solar,8156,2018-11-06T13:30:00-06:00,199,0.815783,0.739400,0.430500,0.044434,lag_1 +0.917; roll_std_4 -0.258; grid_1m_range_lag_1 -0.250
+evening,3538,2018-12-15T18:00:00-06:00,242,0.815783,0.491841,0.638250,-0.440313,lag_1 -0.318; hour_cos +0.182; roll_mean_672 -0.076

@@ -1,0 +1,13 @@
+metric,value
+rows,876000.0
+final_cols,74.0
+dropped_cols,65.0
+n_dataids,25.0
+flag0_pct,99.1
+flag2_pct,0.9
+solar_owner_count,19.0
+no_solar_count,6.0
+net_load_mean,0.8575000166893005
+net_load_std,1.6578999757766724
+lag96_fill_pct,98.89
+extreme_hot_pct,9.11

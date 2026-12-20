@@ -1,0 +1,95 @@
+kolon,eksiklik_pct,hane_kapsamı,karar,gerekçe
+ts_utc,0.0,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+dataid,0.0,0,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+local_15min,0.38,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+air1,4.97,24,keep_appliance_flag,Cihaz bayrak/agg; 24 hanede aktif
+air2,92.18,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+air3,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+airwindowunit1,96.04,1,drop,>=%95 eksik; hane kapsamı 1
+aquarium1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+bathroom1,60.61,10,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+bathroom2,92.19,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+bedroom1,56.34,11,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+bedroom2,84.1,4,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+bedroom3,96.01,1,drop,>=%95 eksik; hane kapsamı 1
+bedroom4,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+bedroom5,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+battery1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+car1,68.75,8,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+car2,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+circpump1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+clotheswasher1,5.64,24,keep_appliance_flag,Cihaz bayrak/agg; 24 hanede aktif
+clotheswasher_dryg1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+diningroom1,92.01,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+diningroom2,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+dishwasher1,1.63,25,keep_appliance_flag,Cihaz bayrak/agg; 25 hanede aktif
+disposal1,40.86,15,keep_appliance_flag,Cihaz bayrak/agg; 15 hanede aktif
+drye1,28.42,18,keep_appliance_flag,Cihaz bayrak/agg; 18 hanede aktif
+dryg1,60.61,10,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+freezer1,92.34,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+furnace1,5.12,24,keep_appliance_flag,Cihaz bayrak/agg; 24 hanede aktif
+furnace2,92.0,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+garage1,88.56,3,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+garage2,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+grid,0.97,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+heater1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+heater2,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+heater3,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+housefan1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+icemaker1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+jacuzzi1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+kitchen1,84.2,4,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+kitchen2,96.17,1,drop,>=%95 eksik; hane kapsamı 1
+kitchenapp1,21.28,20,keep_appliance_flag,Cihaz bayrak/agg; 20 hanede aktif
+kitchenapp2,36.78,16,keep_appliance_flag,Cihaz bayrak/agg; 16 hanede aktif
+lights_plugs1,52.65,12,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+lights_plugs2,64.6,9,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+lights_plugs3,80.08,5,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+lights_plugs4,96.04,1,drop,>=%95 eksik; hane kapsamı 1
+lights_plugs5,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+lights_plugs6,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+livingroom1,65.24,9,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+livingroom2,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+microwave1,13.12,22,keep_appliance_flag,Cihaz bayrak/agg; 22 hanede aktif
+office1,84.52,4,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+outsidelights_plugs1,96.18,1,drop,>=%95 eksik; hane kapsamı 1
+outsidelights_plugs2,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+oven1,36.6,16,keep_appliance_flag,Cihaz bayrak/agg; 16 hanede aktif
+oven2,96.06,1,drop,>=%95 eksik; hane kapsamı 1
+pool1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+pool2,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+poollight1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+poolpump1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+pump1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+range1,88.5,3,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+refrigerator1,9.14,23,keep_appliance_flag,Cihaz bayrak/agg; 23 hanede aktif
+refrigerator2,92.04,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+security1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+sewerpump1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+shed1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+solar,24.71,19,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+solar2,100.0,0,drop,%100 NaN; Pecan hanelerinde ikinci solar dizisi yok
+sprinkler1,92.01,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+sumppump1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+utilityroom1,92.35,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+venthood1,72.36,7,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+waterheater1,92.33,2,drop,">50% eksik, haneye özgü cihaz; bayrak türetilmeyecek"
+waterheater2,96.33,1,drop,>=%95 eksik; hane kapsamı 1
+wellpump1,100.0,0,drop,>=%95 eksik; hane kapsamı 0
+winecooler1,96.33,1,drop,>=%95 eksik; hane kapsamı 1
+leg1v,1.05,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+leg2v,1.05,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+grid_1m_mean,0.97,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+grid_1m_std,0.97,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+grid_1m_max,0.97,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+grid_1m_min,0.97,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+grid_1m_range,0.97,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+n_minutes_observed,0.97,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+net_load,0.84,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+data_quality_flag,0.0,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+temperature_2m,0.0,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+relative_humidity_2m,100.0,0,drop,CSV sadece sicaklik; %100 NaN
+shortwave_radiation,100.0,0,drop,CSV sadece sicaklik; %100 NaN
+wind_speed_10m,100.0,0,drop,CSV sadece sicaklik; %100 NaN
+CDD,0.0,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"
+HDD,0.0,25,keep_core,"Çekirdek: hedef, grid, hava, 1min volatilite, meta"

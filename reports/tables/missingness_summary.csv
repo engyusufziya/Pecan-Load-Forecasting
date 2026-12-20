@@ -1,0 +1,5 @@
+bant,n_kolon
+5-50% (kısmi),10
+50-95% (yoğun eksik),23
+<5% (tam dolu),19
+>=95% (neredeyse boş),42
